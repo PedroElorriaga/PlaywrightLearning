@@ -1,0 +1,9 @@
+Após iniciar o shell do pipenv, execute os seguintes comandos
+
+1- pipenv install playwright
+
+2- playwright install
+
+
+Comandos úteis
+    playwright codegen <url_pagina> -> Abre um localizador de elementos da página
